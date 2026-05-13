@@ -1,1 +1,3 @@
 # sort-of-visualizer
+
+Raylib Sorting Visualizer, probably obvious what it does...
